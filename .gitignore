@@ -1,0 +1,10 @@
+# Raw downloads (re-create with build/fetch_data.sh)
+data_raw/
+vendor_raw/
+__pycache__/
+*.pyc
+node_modules/
+.env*
+*.png
+!site/**/*.png
+.DS_Store
